@@ -21,13 +21,15 @@
     "@sdkwork/zhiya-pc-commons": "workspace:*",
     "@sdkwork/zhiya-pc-core": "workspace:*",
     "lucide-react": "catalog:",
-    "react": "catalog:",
-    "react-dom": "catalog:",
     "react-i18next": "catalog:",
     "react-router-dom": "catalog:"
   },
   "devDependencies": {
     "typescript": "catalog:",
     "vitest": "catalog:"
+  },
+  "peerDependencies": {
+    "react": "catalog:",
+    "react-dom": "catalog:"
   }
 }

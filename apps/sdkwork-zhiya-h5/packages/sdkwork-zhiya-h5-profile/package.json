@@ -21,8 +21,6 @@
     "@sdkwork/zhiya-h5-commons": "workspace:*",
     "@sdkwork/zhiya-h5-core": "workspace:*",
     "lucide-react": "catalog:",
-    "react": "catalog:",
-    "react-dom": "catalog:",
     "react-i18next": "catalog:",
     "react-router-dom": "catalog:",
     "zustand": "catalog:"
@@ -30,5 +28,9 @@
   "devDependencies": {
     "typescript": "catalog:",
     "vitest": "catalog:"
+  },
+  "peerDependencies": {
+    "react": "catalog:",
+    "react-dom": "catalog:"
   }
 }

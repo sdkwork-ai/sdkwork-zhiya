@@ -22,12 +22,14 @@
     "@sdkwork/zhiya-route-core": "workspace:*",
     "@sdkwork/zhiya-service-core": "workspace:*",
     "i18next": "catalog:",
-    "react": "catalog:",
     "react-i18next": "catalog:",
     "zustand": "catalog:"
   },
   "devDependencies": {
     "typescript": "catalog:",
     "vitest": "catalog:"
+  },
+  "peerDependencies": {
+    "react": "catalog:"
   }
 }
