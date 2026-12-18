@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "Zhiya (知鸭) — AI 时代的家庭教育与活动平台 repository (family/child, activities, registration, check-in, reviews, coupons, messages, org workspace, AI assistant).",
-  "packageManager": "pnpm@12.4.1",
+  "packageManager": "pnpm@12.29.0",
   "engines": {
     "node": ">=22.18.0"
   },
@@ -34,15 +34,6 @@
     "typecheck": "pnpm -r --if-present typecheck",
     "verify": "node scripts/sdkwork-command.mjs verify",
     "check:release-access-token:require-anchor": "node ../sdkwork-specs/tools/check-release-access-token-env.mjs --root . --require-anchor"
-  },
-  "pnpm": {
-    "onlyBuiltDependencies": [
-      "esbuild"
-    ],
-    "overrides": {
-      "react": "19.3.1",
-      "react-dom": "19.3.1"
-    }
   },
   "devDependencies": {
     "@sdkwork/sdk-common": "workspace:*"
